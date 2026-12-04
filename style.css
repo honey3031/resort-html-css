@@ -1,0 +1,269 @@
+.resort{
+    background-image: url(resort.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height:90vh;
+
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    color: black;
+    font-weight: bolder;
+    
+    border: 2px solid wheat;
+    
+
+}
+
+nav{
+    display: flex;
+    gap: 30px;
+    
+}
+
+nav a{
+    text-decoration: none;
+    color: black;
+}
+
+button{
+    border: 3px solid black;
+    color:black;
+    background-color: transparent;
+    padding: 10px 20px;
+    font-size: 15px;
+    border-radius: 10px;
+}
+
+.b:hover{
+    
+    background-color:rgb(192, 217, 227);
+    
+}
+
+
+.resort_det{
+    width: 75%;
+    margin: 60px auto;
+}
+
+.Cards{
+    display: flex;
+    gap: 30px;
+}
+
+.card{
+    flex: 1;
+    aspect-ratio: 1/1;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    
+}
+.gallery{
+    background-image: url(gallery.png);
+}
+
+.Amenities{
+    background-image: url(amen.png);
+}
+
+.packages{
+    background-image: url(pack.png);
+}
+
+.card h2{
+    font-size: 32px;
+    font-weight: normal;
+}
+
+.about{
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.about h2{
+    flex: 1;
+    font-size: 32px;
+    font-weight: normal;
+
+}
+
+.des{
+    flex: 2;
+}
+
+.h_b{
+    cursor: pointer;
+    font-weight: bold;
+}
+
+
+.tree{
+    background-image: url(tree.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: rgb(235, 238, 241);
+    font-family: 'Courier New', Courier, monospace;
+    font-style: italic;
+    font-size: larger;
+    margin: 10px;
+}
+
+.book{
+    color: black;
+    background-color: transparent;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    
+}
+
+.book:hover{
+    
+    background-color: white;
+    
+}
+.book:focus{
+    
+    background-color: white;
+    
+}
+.location{
+    /* width: 75%;
+    margin: 100px auto; */
+    display: flex;
+    gap: 30px;
+    
+
+}
+
+.loc ,.social{
+    flex: 1;
+    min-width: 0;
+
+}
+
+.loc p,.social-links{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.loc iframe{
+    border: none;
+    width: 100%;
+    aspect-ratio: 3/2;
+    display: block;
+}
+
+.social-links a{
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+.img_grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 8px;
+}
+.img_grid img{
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    display: block;
+}
+
+.footer {
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.5),
+        rgba(0, 0, 0, 0.5)
+    ), url("footer.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: 460px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin: 50px;
+}
+
+
+.newsletter {
+    text-align: center;
+    padding: 130px 20px 60px;
+}
+
+.newsletter h2 {
+    font-size: 30px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+
+
+.subscribe-form {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 35px;
+}
+
+.subscribe-form input {
+    width: 320px;
+    padding: 20px 15px;
+    font-size: 16px;
+    border: none;
+    border-radius: 3px;
+    background-color: white;
+}
+
+.subscribe-form button {
+    padding: 20px 45px;
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 3px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 10%;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.footer-links {
+    display: flex;
+    gap: 18px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+}
